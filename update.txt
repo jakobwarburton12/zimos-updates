@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=100
-version=2.4.1 CLIP
-title=ZimOS 2.4.1 - Drag to select in the Terminal, picture wallpapers, clipboard history, Ctrl+T and Ctrl+F everywhere
-note=Terminal: drag with the mouse to select, double-click a word, Ctrl+A selects all and Ctrl+C copies the selection; Ctrl+F in Notepad and Terminal searches the app you are in
-note=Clipboard history: press Ctrl+Shift+V (or type clip in Ctrl+K) to see the last 16 things you copied and paste one; copied files and pictures paste into Notepad as [image: name] lines
-note=Use any .png, .jpg or .bmp as your wallpaper (the Wallpaper button in the Viewer, or wpimage in the Terminal); Ctrl+T, Ctrl+W and Ctrl+Tab now work in Files, Terminal and Browser too; windows opening and closing no longer wobble the buttons behind them
+build=101
+version=2.4.2 CLEAR
+title=ZimOS 2.4.2 - Clean open and close animations, wallpaper picture button, ZimOS Store in Apps
+note=Windows opening and closing animate as one clean piece: the buttons of apps behind no longer show through
+note=Settings > Wallpaper has a Picture... button: pick a .png, .jpg or .bmp and it becomes your wallpaper
+note=ZimOS Store is now a real app in the Apps menu and Quick search; pasting pictures into Notepad now tells you it is not possible yet
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
