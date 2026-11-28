@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=99
-version=2.4.0 FLOW
-title=ZimOS 2.4.0 - ZimOS Developer in Apps, pointer always on top, find in the current app, more bounce, 128 windows
-note=ZimOS Developer is now a real app in the Apps menu and Quick search; the mouse pointer is always drawn on top and no longer blinks on and off
-note=Type find and two spaces in Ctrl+K, then what to look for, to search the app you are in (Notepad, Files, Terminal, Settings); Quick search and clicks repaint less, so less lag
-note=Almost every rounded button, chip, card and field bounces when clicked; up to 128 windows, with a notification at 100+ apps and tabs asking you to close some
+build=100
+version=2.4.1 CLIP
+title=ZimOS 2.4.1 - Drag to select in the Terminal, picture wallpapers, clipboard history, Ctrl+T and Ctrl+F everywhere
+note=Terminal: drag with the mouse to select, double-click a word, Ctrl+A selects all and Ctrl+C copies the selection; Ctrl+F in Notepad and Terminal searches the app you are in
+note=Clipboard history: press Ctrl+Shift+V (or type clip in Ctrl+K) to see the last 16 things you copied and paste one; copied files and pictures paste into Notepad as [image: name] lines
+note=Use any .png, .jpg or .bmp as your wallpaper (the Wallpaper button in the Viewer, or wpimage in the Terminal); Ctrl+T, Ctrl+W and Ctrl+Tab now work in Files, Terminal and Browser too; windows opening and closing no longer wobble the buttons behind them
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
