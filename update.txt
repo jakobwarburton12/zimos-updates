@@ -1,11 +1,10 @@
 ZIMUPDATE 1
-build=93
-version=2.3.4 SHEET
-title=ZimOS 2.3.4 - Resize every app, the big top bar, screenshots
-note=Every app window can be resized now: drag an edge or a corner
-note=Top bar: click the arrow by the clock for a big sheet with the calendar and alerts
-note=All notifications show in the top bar, and the sheet shows the app you are using
-note=Screenshot: press PrtSc or use Quick settings to pick an app, an area or the screen
+build=96
+version=2.3.7 BOUNCE
+title=ZimOS 2.3.7 - Shortcuts, drag to select, bouncy animations, top menu options, date info
+note=Ctrl+A / C / X / V / Z / Y work in Notepad, Files, the Desktop and the Browser address bar (Ctrl+D, Ctrl+L, Ctrl+M too); drag or Shift+arrows to select in Notepad
+note=Springy switches, windows and top menu; Settings > Motion lets you turn bounce off, change the top menu speed and hide its cards
+note=Click a day in the top menu calendar to see info about it; Notepad tabs are now in the title bar and more apps have items up top
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
