@@ -1,5 +1,5 @@
 ZIMUPDATE 1
-build=93
+build=94
 version=2.3.5 SETTINGS
 title=ZimOS 2.3.5 - New Settings with search, swipe away notifications, bigger calendar
 note=Settings: every page has the new look at the top, and a search box finds any setting
