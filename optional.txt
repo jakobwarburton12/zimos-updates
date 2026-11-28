@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=94
-version=2.3.5 SETTINGS
-title=ZimOS 2.3.5 - New Settings with search, swipe away notifications, bigger calendar
-note=Settings: every page has the new look at the top, and a search box finds any setting
-note=Click the clock for the round calendar, press Expand for the big one with everything
-note=Swipe a notification sideways to dismiss it; the big view shows all the text
-note=Every app window can be resized, and PrtSc picks an app, an area or the screen
+build=95
+version=2.3.6 TABS
+title=ZimOS 2.3.6 - Tabs in the title bar, Terminal Help, search in Settings title, smooth expanding sheet
+note=Browser, File Explorer and Terminal now have their tabs up in the title bar (a bit taller)
+note=Terminal has a Help button that opens a Help tab; Notepad has Save and New tab up top
+note=Settings: the search box is in the middle of the title bar, every page has a new header
+note=The big top sheet now grows out of the clock with rounded corners
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos-optional/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos-optional/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos-optional/ZimOS-2.kernel
