@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=97
-version=2.3.8 QUICK
-title=ZimOS 2.3.8 - Quick search (Ctrl+K), right-click menus on title bars and inside apps
-note=Press Ctrl+K for Quick search: a rounded box that drops out of the top and asks what you want to search today (apps, files, settings, sums like 12*7, web addresses)
-note=Right-click the top of any app for Close, Force close, Take screenshot of app, Minimize, Maximize, Fullscreen, Snap, Centre and app items
-note=Apps can have their own right-click menu: Notepad has one, and ZimScript apps add a context line with item lines under it; Ctrl+Shift+S takes a screenshot
+build=98
+version=2.3.9 POP
+title=ZimOS 2.3.9 - Pill tabs, Quick search pill with a live wave, mini calculator and calendar, things bounce
+note=Tabs in Browser, Files and Notepad are now round pills like the Terminal tabs, and the Notepad + button no longer sits on top of Undo
+note=Quick search is a round pill with a blue and green wave around it while it waits for you to type; the results drop down once you start typing
+note=Type calc in Ctrl+K for a mini calculator, or cale for a mini calendar with dates and what is happening; buttons, tabs, dock icons and windows bounce big and small when you click them
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
