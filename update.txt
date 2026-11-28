@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=96
-version=2.3.7 BOUNCE
-title=ZimOS 2.3.7 - Shortcuts, drag to select, bouncy animations, top menu options, date info
-note=Ctrl+A / C / X / V / Z / Y work in Notepad, Files, the Desktop and the Browser address bar (Ctrl+D, Ctrl+L, Ctrl+M too); drag or Shift+arrows to select in Notepad
-note=Springy switches, windows and top menu; Settings > Motion lets you turn bounce off, change the top menu speed and hide its cards
-note=Click a day in the top menu calendar to see info about it; Notepad tabs are now in the title bar and more apps have items up top
+build=97
+version=2.3.8 QUICK
+title=ZimOS 2.3.8 - Quick search (Ctrl+K), right-click menus on title bars and inside apps
+note=Press Ctrl+K for Quick search: a rounded box that drops out of the top and asks what you want to search today (apps, files, settings, sums like 12*7, web addresses)
+note=Right-click the top of any app for Close, Force close, Take screenshot of app, Minimize, Maximize, Fullscreen, Snap, Centre and app items
+note=Apps can have their own right-click menu: Notepad has one, and ZimScript apps add a context line with item lines under it; Ctrl+Shift+S takes a screenshot
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
