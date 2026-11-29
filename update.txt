@@ -1,11 +1,10 @@
 ZIMUPDATE 1
-build=109
-version=3.0.29 DEV
-title=ZimOS 3.0.29 DEV - Quick Search settings, always-on island, equations and answers
-note=Settings > Motion is tidy again (nothing overlaps); the Quick search options moved to a new Quick Search group in Settings
-note=Bubble mode: optional always-on black island with the time - tap for notifications + calendar, double tap or Ctrl+K for search
-note=Quick search: type an equation like 2+3*4 and the calculator preview opens by itself
-note=Quick search: ask what day it is, what time it is, what is on your calendar today or tomorrow, days until Christmas, flip a coin, tell me a joke - type ? for quick questions
+build=110
+version=3.0.30 DEV
+title=ZimOS 3.0.30 DEV - Island covers the clock, Quick Search asks and learns, Guide with previews
+note=The always-on island now covers the date and time of the top bar behind it
+note=Quick Search asks a new question every time you open it (Open Settings? Open Browser? What day is it?) - Enter says yes, and it learns what you open at what time of day
+note=Guide: 9 pages now, every page has a preview picture, an Interactive mode you can click through, and a Fullscreen button
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
