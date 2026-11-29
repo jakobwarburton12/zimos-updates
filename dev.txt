@@ -1,5 +1,5 @@
 ZIMUPDATE 1
-build=103
+build=104
 version=3.0.27 DEV
 title=ZimOS 3.0.27 DEV - Web Filter, Screen Time, Work Rules and 2 new apps
 note=New Work apps: Web Filter (blocks sites in the Browser), Screen Time, Work Rules (blocks apps and actions) - all need the PIN
