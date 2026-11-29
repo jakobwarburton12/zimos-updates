@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=107
-version=3.0.27 DEV
-title=ZimOS 3.0.27 DEV - New setup, account types and Quick search island
-note=Bigger setup: Welcome, Personalize, account type (Work, Parental, Online, Offline), then the administrator - and you are done
-note=Quick search resizes smoothly when results change; Settings > Motion: Pill or Bubble (a black island joined to the top of the screen, like the Dynamic Island, that grows for the results), with a live preview in setup
-note=New apps: Web Filter, Screen Time, Work Rules (need the PIN), Convert and Stopwatch
-note=Did you mean spelling help in Terminal, Notepad and Quick search; small wave around the Apps menu and Desktops search
+build=108
+version=3.0.28 DEV
+title=ZimOS 3.0.28 DEV - Quick search commands (idk, about, game) and an OLED black bubble
+note=Quick search: type two spaces then idk and it offers you a surprise (Enter = yes, Esc = no thanks)
+note=Quick search: two spaces then about shows info about the app you are on (size, position, state, windows open)
+note=Quick search: two spaces then interactive or game opens a small catch-the-dot game right inside the box
+note=The Bubble style of Quick search is now OLED black, like the Dynamic Island
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
