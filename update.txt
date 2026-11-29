@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=108
-version=3.0.28 DEV
-title=ZimOS 3.0.28 DEV - Quick search commands (idk, about, game) and an OLED black bubble
-note=Quick search: type two spaces then idk and it offers you a surprise (Enter = yes, Esc = no thanks)
-note=Quick search: two spaces then about shows info about the app you are on (size, position, state, windows open)
-note=Quick search: two spaces then interactive or game opens a small catch-the-dot game right inside the box
-note=The Bubble style of Quick search is now OLED black, like the Dynamic Island
+build=109
+version=3.0.29 DEV
+title=ZimOS 3.0.29 DEV - Quick Search settings, always-on island, equations and answers
+note=Settings > Motion is tidy again (nothing overlaps); the Quick search options moved to a new Quick Search group in Settings
+note=Bubble mode: optional always-on black island with the time - tap for notifications + calendar, double tap or Ctrl+K for search
+note=Quick search: type an equation like 2+3*4 and the calculator preview opens by itself
+note=Quick search: ask what day it is, what time it is, what is on your calendar today or tomorrow, days until Christmas, flip a coin, tell me a joke - type ? for quick questions
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
