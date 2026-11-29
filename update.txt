@@ -1,10 +1,11 @@
 ZIMUPDATE 1
-build=101
-version=2.4.2 CLEAR
-title=ZimOS 2.4.2 - Clean open and close animations, wallpaper picture button, ZimOS Store in Apps
-note=Windows opening and closing animate as one clean piece: the buttons of apps behind no longer show through
-note=Settings > Wallpaper has a Picture... button: pick a .png, .jpg or .bmp and it becomes your wallpaper
-note=ZimOS Store is now a real app in the Apps menu and Quick search; pasting pictures into Notepad now tells you it is not possible yet
+build=106
+version=3.0.27 DEV
+title=ZimOS 3.0.27 DEV - New setup, account types and Quick search bubble
+note=Bigger setup: Welcome, Personalize, account type (Work, Parental, Online, Offline), then the administrator - and you are done
+note=Quick search resizes smoothly when results change; Settings > Motion: Pill or Bubble (a black dot drops and grows into the box), with a live preview in setup
+note=New apps: Web Filter, Screen Time, Work Rules (need the PIN), Convert and Stopwatch
+note=Did you mean spelling help in Terminal, Notepad and Quick search; small wave around the Apps menu and Desktops search
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
