@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=110
-version=3.0.30 DEV
-title=ZimOS 3.0.30 DEV - Island covers the clock, Quick Search asks and learns, Guide with previews
-note=The always-on island now covers the date and time of the top bar behind it
-note=Quick Search asks a new question every time you open it (Open Settings? Open Browser? What day is it?) - Enter says yes, and it learns what you open at what time of day
-note=Guide: 9 pages now, every page has a preview picture, an Interactive mode you can click through, and a Fullscreen button
+build=111
+version=3.0.31 DEV
+title=ZimOS 3.0.31 DEV - Browser backend with downloads, MP3 and WAV sound, ZIP files
+note=Browser: a new backend saves files (mp3, wav, zip, pictures...) into Downloads and opens them
+note=Sound: MP3 and WAV play in Viewer with Play / Stop, also straight from the Browser
+note=ZIP files open like a folder in Viewer: look inside, open one file or Extract all
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
