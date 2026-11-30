@@ -1,11 +1,12 @@
 ZIMUPDATE 1
-build=105
-version=3.0.27 DEV
-title=ZimOS 3.0.27 DEV - New bigger setup with account types
-note=Bigger setup screen: Welcome, Personalize, account type, administrator - then you are done
-note=Choose Work, Parental, Online or Offline when you set up your account
-note=Web Filter, Screen Time, Work Rules, Convert and Stopwatch apps; did you mean spelling help
-note=Apps menu and Desktops search have a small moving wave around them until you type
+build=113
+version=3.0.33 DEV
+title=ZimOS 3.0.33 DEV - One-tone liquid glass, VMware display driver, your monitor's own resolution
+note=Liquid glass: one even tone everywhere. No darker corners, no coloured edge strips, no lighter bars in title bars
+note=App icon styles now reach every icon: Notepad, About, Install ZimOS and your own apps change too
+note=Screen: ZimOS now uses your monitor's own resolution. In a virtual machine it still uses Full HD (1080p)
+note=VMware: new SVGA II display driver, so VMware gets 1080p and the Display page can switch the mode
+note=Bigger screens (up to 1440p) are drawn without flicker
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos-dev/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos-dev/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos-dev/ZimOS-2.kernel
