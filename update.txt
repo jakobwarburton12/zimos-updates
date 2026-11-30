@@ -1,10 +1,12 @@
 ZIMUPDATE 1
-build=111
-version=3.0.31 DEV
-title=ZimOS 3.0.31 DEV - Browser backend with downloads, MP3 and WAV sound, ZIP files
-note=Browser: a new backend saves files (mp3, wav, zip, pictures...) into Downloads and opens them
-note=Sound: MP3 and WAV play in Viewer with Play / Stop, also straight from the Browser
-note=ZIP files open like a folder in Viewer: look inside, open one file or Extract all
+build=113
+version=3.0.33 DEV
+title=ZimOS 3.0.33 DEV - One-tone liquid glass, VMware display driver, your monitor's own resolution
+note=Liquid glass: one even tone everywhere. No darker corners, no coloured edge strips, no lighter bars in title bars
+note=App icon styles now reach every icon: Notepad, About, Install ZimOS and your own apps change too
+note=Screen: ZimOS now uses your monitor's own resolution. In a virtual machine it still uses Full HD (1080p)
+note=VMware: new SVGA II display driver, so VMware gets 1080p and the Display page can switch the mode
+note=Bigger screens (up to 1440p) are drawn without flicker
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
