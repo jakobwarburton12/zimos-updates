@@ -1,11 +1,12 @@
 ZIMUPDATE 1
-build=95
-version=2.3.6 TABS
-title=ZimOS 2.3.6 - Tabs in the title bar, Terminal Help, search in Settings title, smooth expanding sheet
-note=Browser, File Explorer and Terminal now have their tabs up in the title bar (a bit taller)
-note=Terminal has a Help button that opens a Help tab; Notepad has Save and New tab up top
-note=Settings: the search box is in the middle of the title bar, every page has a new header
-note=The big top sheet now grows out of the clock with rounded corners
+build=112
+version=3.0.32 DEV
+title=ZimOS 3.0.32 DEV - Liquid redesign, Ask Search AI, Compress to ZIP, icon styles
+note=Liquid look: glass edges, shine and an accent tint across the whole system, plus 4 liquid wallpapers
+note=Blur: the top bar is blurred, apps and windows stay sharp (Settings > Liquid > Blur: Top bar only / Everywhere)
+note=Ask Search: right-click anywhere > Ask Search. A free built-in assistant for maths, units, ZimOS help and commands, with an optional free online helper
+note=Compress to ZIP: right-click a folder to make a .zip next to it
+note=App icons: match your accent colour, or go dark or white (Settings > Liquid)
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos-optional/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos-optional/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos-optional/ZimOS-2.kernel
