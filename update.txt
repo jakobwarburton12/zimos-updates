@@ -1,11 +1,10 @@
 ZIMUPDATE 1
-build=116
+build=117
 version=2.0.27
-title=ZimOS 2.0.27 - Fade into the system, no more Getting ready screens, Get Started! in setup
-note=A short fade after the boot screen instead of jumping straight into the system
-note=The Getting set up ready and Getting your ZimOS ready screens are gone
-note=Setup: the Get Started! button pops in and pulses like the one on the first start
-note=The version now says just ZimOS 2.0.27 everywhere (no more ABOUT)
+title=ZimOS 2.0.27 - Update button next to your name, hide it, update restarts on its own
+note=The update button is now on the left of your user name, spaced like the name
+note=New Hide button in the update panel (it comes back when a newer update is found)
+note=Updating: ZimOS just restarts, shows Updating in progress on the next start, then restarts once more and you are done
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
