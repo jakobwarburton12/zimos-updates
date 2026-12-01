@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=118
+build=119
 version=2.0.27
-title=ZimOS 2.0.27 - Keyboard shortcuts and the Shortcuts app
-note=New Shortcuts app: see, change, add, turn off and delete your keyboard shortcuts
-note=Open it with Ctrl + /, from the Help menu in the top bar, or type shortcuts in the Terminal
-note=Standard shortcuts: Ctrl + Alt + T Terminal, F Files, N Notepad, S Settings, C Calculator, P Paint, M Task Manager, L Lock, W Close window, D Minimize
-note=Your shortcuts are saved per user
+title=ZimOS 2.0.27 - New Updating screen, Shortcuts picker, top bar fix
+note=The Updating screen is now the boot shapes moving on black, with Updating and Don't turn off your PC
+note=Shortcuts app: Pick action opens a list so you choose exactly what a shortcut does
+note=Top bar: a long user name is shortened so it never overlaps the clock, and the update button moves with it
+note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
