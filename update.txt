@@ -1,10 +1,11 @@
 ZIMUPDATE 1
-build=117
+build=118
 version=2.0.27
-title=ZimOS 2.0.27 - Update button next to your name, hide it, update restarts on its own
-note=The update button is now on the left of your user name, spaced like the name
-note=New Hide button in the update panel (it comes back when a newer update is found)
-note=Updating: ZimOS just restarts, shows Updating in progress on the next start, then restarts once more and you are done
+title=ZimOS 2.0.27 - Keyboard shortcuts and the Shortcuts app
+note=New Shortcuts app: see, change, add, turn off and delete your keyboard shortcuts
+note=Open it with Ctrl + /, from the Help menu in the top bar, or type shortcuts in the Terminal
+note=Standard shortcuts: Ctrl + Alt + T Terminal, F Files, N Notepad, S Settings, C Calculator, P Paint, M Task Manager, L Lock, W Close window, D Minimize
+note=Your shortcuts are saved per user
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
