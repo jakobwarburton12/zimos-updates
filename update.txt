@@ -1,10 +1,11 @@
 ZIMUPDATE 1
-build=119
+build=120
 version=2.0.27
-title=ZimOS 2.0.27 - New Updating screen, Shortcuts picker, top bar fix
-note=The Updating screen is now the boot shapes moving on black, with Updating and Don't turn off your PC
-note=Shortcuts app: Pick action opens a list so you choose exactly what a shortcut does
-note=Top bar: a long user name is shortened so it never overlaps the clock, and the update button moves with it
+title=ZimOS 2.0.27 - Diagnostics, Keyboard tester, new start and shut down screens
+note=New Diagnostics app: live CPU, memory and storage numbers with graphs, plus a Run check button
+note=New Keyboard tester app: turns off every key (Alt + F1 to F12, F12 and holding Delete or End still work) and lights up each key you press
+note=Starting, Restarting and boot menu screens now use the new moving shapes look
+note=Open them from the Help menu in the top bar, or type diag or kbtest in the Terminal
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
