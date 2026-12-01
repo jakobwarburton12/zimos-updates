@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=120
+build=121
 version=2.0.27
-title=ZimOS 2.0.27 - Diagnostics, Keyboard tester, new start and shut down screens
-note=New Diagnostics app: live CPU, memory and storage numbers with graphs, plus a Run check button
-note=New Keyboard tester app: turns off every key (Alt + F1 to F12, F12 and holding Delete or End still work) and lights up each key you press
-note=Starting, Restarting and boot menu screens now use the new moving shapes look
-note=Open them from the Help menu in the top bar, or type diag or kbtest in the Terminal
+title=ZimOS 2.0.27 - Apps menu, Keyboard tester in Diagnostics, editable dock
+note=Diagnostics, Keyboard tester and Shortcuts are now in the Apps menu
+note=Diagnostics has two tabs: Overview and Keyboard tester (every key lights up as you press it)
+note=The dock is editable: press the + button to add Lock, Shut down, Restart, C: drive, Trash, apps or the selected file
+note=Right-click a dock item to remove it or move it left or right. Drag a file onto the + button to add it as a shortcut
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
