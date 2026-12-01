@@ -1,13 +1,11 @@
 ZIMUPDATE 1
-build=115
+build=116
 version=2.0.27
-title=ZimOS 2.0.27 - New boot with morphing shapes, themed setup, sharper big text, dark Bye Bye screen
-note=Boot: two shapes swap places and morph from a ball to a square to a triangle
-note=First start: two dots fly in from opposite corners, meet and pop, then Welcome to ZimOS and a Get Started! button
-note=Setup screens now match the new boot (white with the two shapes in the corners)
-note=Dark mode: the boot and the Bye Bye screen turn dark. The first start is always white
-note=Big text (Welcome, Bye Bye) is smooth instead of pixelated
-note=One version number: ZimOS 2.0.27
+title=ZimOS 2.0.27 - Fade into the system, no more Getting ready screens, Get Started! in setup
+note=A short fade after the boot screen instead of jumping straight into the system
+note=The Getting set up ready and Getting your ZimOS ready screens are gone
+note=Setup: the Get Started! button pops in and pulses like the one on the first start
+note=The version now says just ZimOS 2.0.27 everywhere (no more ABOUT)
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
