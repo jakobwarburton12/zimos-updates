@@ -1,12 +1,12 @@
 ZIMUPDATE 1
-build=122
+build=123
 version=2.0.27
-title=ZimOS 2.0.27 - Fullscreen mode, Theater mode, dock width
-note=New Window mode in Settings > Dock: Normal, Fullscreen or Theater
-note=Fullscreen mode: every app opens fullscreen. Touch the top or bottom edge of the screen to slide the top bar and dock in. Closing the app returns to the normal desktop
-note=Theater mode: apps fill the whole screen with no title bar at all. Touch the top edge for a Close app / Window button
-note=After closing a Theater app you get the tile screen (the Apps view) or the normal desktop. Choose in Settings > Dock
-note=Dock settings now have Dock height and Dock width
+title=ZimOS 2.0.27 - More settings: auto-lock, hot corners, start-up apps, do not disturb
+note=New More tab in ZimOS Control (Start menu > ZimOS Control)
+note=Auto-lock: locks the screen when the keyboard and mouse have not been used for 1, 5, 10, 15 or 30 minutes
+note=Hot corners: rest the pointer in any screen corner to open Apps, lock the screen or show the desktop
+note=Open at startup: choose apps that open by themselves every time ZimOS starts
+note=Do not disturb: notifications go to the list without pop-ups
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
