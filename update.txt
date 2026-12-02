@@ -1,11 +1,12 @@
 ZIMUPDATE 1
-build=121
+build=122
 version=2.0.27
-title=ZimOS 2.0.27 - Apps menu, Keyboard tester in Diagnostics, editable dock
-note=Diagnostics, Keyboard tester and Shortcuts are now in the Apps menu
-note=Diagnostics has two tabs: Overview and Keyboard tester (every key lights up as you press it)
-note=The dock is editable: press the + button to add Lock, Shut down, Restart, C: drive, Trash, apps or the selected file
-note=Right-click a dock item to remove it or move it left or right. Drag a file onto the + button to add it as a shortcut
+title=ZimOS 2.0.27 - Fullscreen mode, Theater mode, dock width
+note=New Window mode in Settings > Dock: Normal, Fullscreen or Theater
+note=Fullscreen mode: every app opens fullscreen. Touch the top or bottom edge of the screen to slide the top bar and dock in. Closing the app returns to the normal desktop
+note=Theater mode: apps fill the whole screen with no title bar at all. Touch the top edge for a Close app / Window button
+note=After closing a Theater app you get the tile screen (the Apps view) or the normal desktop. Choose in Settings > Dock
+note=Dock settings now have Dock height and Dock width
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
