@@ -1,12 +1,13 @@
 ZIMUPDATE 1
-build=123
+build=124
 version=2.0.27
-title=ZimOS 2.0.27 - More settings: auto-lock, hot corners, start-up apps, do not disturb
-note=New More tab in ZimOS Control (Start menu > ZimOS Control)
-note=Auto-lock: locks the screen when the keyboard and mouse have not been used for 1, 5, 10, 15 or 30 minutes
-note=Hot corners: rest the pointer in any screen corner to open Apps, lock the screen or show the desktop
-note=Open at startup: choose apps that open by themselves every time ZimOS starts
-note=Do not disturb: notifications go to the list without pop-ups
+title=ZimOS 2.0.27 - New ZimOS logo, icon pack, Code Studio files and permissions
+note=New ZimOS logo: a gradient Z tile, used on the start-up screen, the boot logo and the sign-in animation
+note=Full icon pack (logos, apps, files, system) as PNG, SVG and ICO: ZimOS-IconPack.zip
+note=Code Studio: new Files tab with a folder of files for every app, plus new commands: write, append, deletefile, store, {file:name}, {db:key}
+note=Apps now ask your permission before they restart, shut down, run programs or change settings (Deny, Allow once, Always allow)
+note=New commands for apps (with permission): autolock, hotcorner, sysreg
+note=More database tables for the store: downloads, reviews, app files, icon packs (supabase-update-7.sql)
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
