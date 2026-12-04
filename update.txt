@@ -1,10 +1,13 @@
 ZIMUPDATE 1
-build=127
+build=129
 version=2.0.27
-title=ZimOS 2.0.27 - 6 new example apps, Software scrolling fixed
-note=Software now scrolls properly: the list stops at the end, has a scroll bar, and the mouse wheel and Up / Down keys always redraw it
-note=6 new example apps in Software (14 in all): Tic-Tac-Toe, Cookie Factory, Stopwatch, Number Guess, Reaction Test and Bar Chart. Each is made with ZimCode and uses several files (.zs .dbase .ui .main)
-note=Install any of them, then open its files in Create to see how it works and change it
+title=ZimOS 2.0.27 - New setup, simple lock screen, new logo
+note=Setup is redesigned: a bigger setup box, and only ONE Get Started button now (the extra Welcome page is gone)
+note=New first setup step: choose your Language, Keyboard layout (US, UK, German, French) and set the Time and date. You can try your keyboard right there
+note=The keyboard layout really changes the keys you type, also on the sign-in screen. Change it later in Terminal with: kb us / kb uk / kb de / kb fr, and the language with: lang spanish (and more)
+note=New simple lock screen: just a small clock and date and one line of text on your wallpaper
+note=New ZimOS logo: a blue Z with a tail that wraps around it
+note=New sign-in screen: a glass card with a big profile picture, a rounded password box with a go button, a new Choose user panel, and the sign-in words follow your language
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
