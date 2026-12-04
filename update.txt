@@ -1,14 +1,10 @@
 ZIMUPDATE 1
-build=126
+build=127
 version=2.0.27
-title=ZimOS 2.0.27 - ZimCode apps, demo apps, a simpler Software
-note=Software is now just Browse: no built-in lists any more, only apps (made by ZimOS and by other people), with an Updates button
-note=Nicer Software: a colour band on every app page, hover on rows, stars everywhere
-note=Reviews now show as soon as you post them
-note=8 demo apps in Software, made with ZimOS: Click Counter, Paint Pad, Bouncing Ball, Quiz Master, To-Do List, Calculator, Mini Pong and Dice Lab. Most use several files (.zs .dbase .ui .main)
-note=ZimCode: your apps can now use named variables, text, lists, if / elif / else, while, for, break, functions (fn, call, return), input boxes, rand, sin, sqrt, len, mid, upper and more
-note=Numbers can be written as sums anywhere: rect px+10 py 40 20 red, text 20 20 Score {score*2}, colours from variables: circle x y 8 $col
-note=Create has a new starter project that shows the new commands
+title=ZimOS 2.0.27 - 6 new example apps, Software scrolling fixed
+note=Software now scrolls properly: the list stops at the end, has a scroll bar, and the mouse wheel and Up / Down keys always redraw it
+note=6 new example apps in Software (14 in all): Tic-Tac-Toe, Cookie Factory, Stopwatch, Number Guess, Reaction Test and Bar Chart. Each is made with ZimCode and uses several files (.zs .dbase .ui .main)
+note=Install any of them, then open its files in Create to see how it works and change it
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
