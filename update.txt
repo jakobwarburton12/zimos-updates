@@ -1,13 +1,14 @@
 ZIMUPDATE 1
-build=125
+build=126
 version=2.0.27
-title=ZimOS 2.0.27 - Software is the Store, reviews and stars, Create is a code editor
-note=The ZimOS Store app is gone: the Store is now a button inside Software, with apps made by other people
-note=Stars and reviews: rate an app 1 to 5, write a short review, see the average and the downloads in the list
-note=App pages in the Store have a preview of the app, the reviews and a box to write your own (supabase-update-8.sql)
-note=Create is now like a code editor: a sidebar with the project files, tabs for open files and a live preview
-note=.zs is the main script, .app files are apps you launch, .ui / .dbase / .main hold more code you pull in with: include name.ui
-note=Projects list in the sidebar, new files with a name you choose, Save as app for .app files
+title=ZimOS 2.0.27 - ZimCode apps, demo apps, a simpler Software
+note=Software is now just Browse: no built-in lists any more, only apps (made by ZimOS and by other people), with an Updates button
+note=Nicer Software: a colour band on every app page, hover on rows, stars everywhere
+note=Reviews now show as soon as you post them
+note=8 demo apps in Software, made with ZimOS: Click Counter, Paint Pad, Bouncing Ball, Quiz Master, To-Do List, Calculator, Mini Pong and Dice Lab. Most use several files (.zs .dbase .ui .main)
+note=ZimCode: your apps can now use named variables, text, lists, if / elif / else, while, for, break, functions (fn, call, return), input boxes, rand, sin, sqrt, len, mid, upper and more
+note=Numbers can be written as sums anywhere: rect px+10 py 40 20 red, text 20 20 Score {score*2}, colours from variables: circle x y 8 $col
+note=Create has a new starter project that shows the new commands
 note=Still ZimOS 2.0.27
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
