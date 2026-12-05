@@ -1,7 +1,10 @@
 ZIMUPDATE 1
-build=132
+build=133
 version=2.0.27
-title=ZimOS 2.0.27 - Communities, skins, apps that save
+title=ZimOS 2.0.27 - Photos and code in News, steady votes, Skin builder
+note=News: post PHOTOS and CODE. Press Write a post, pick Photo (choose a picture from your files, it is shrunk so everybody can load it) or Code (type it or press Paste from Create). Code posts have an Open in Create button
+note=Voting feels right now: real up and down arrows that light up for your own vote, the number changes at once, the list no longer jumps, and pressing the same arrow again takes your vote back
+note=Create has a new Skins tab: a full skin builder with theme, accent colour, wallpaper, dock position, dock icons, clock and desktop icons. Every click changes ZimOS live, Undo skin puts it back, Put in my app writes the skin lines, Publish skin shares it in the Store
 note=Setup is redesigned: a bigger setup box, and only ONE Get Started button now (the extra Welcome page is gone)
 note=New first setup step: choose your Language, Keyboard layout (US, UK, German, French) and set the Time and date. You can try your keyboard right there
 note=The keyboard layout really changes the keys you type, also on the sign-in screen. Change it later in Terminal with: kb us / kb uk / kb de / kb fr, and the language with: lang spanish (and more)
