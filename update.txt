@@ -1,13 +1,15 @@
 ZIMUPDATE 1
-build=130
+build=131
 version=2.0.27
-title=ZimOS 2.0.27 - New setup, simple lock screen, new logo
+title=ZimOS 2.0.27 - Skins, apps that save, new setup
 note=Setup is redesigned: a bigger setup box, and only ONE Get Started button now (the extra Welcome page is gone)
 note=New first setup step: choose your Language, Keyboard layout (US, UK, German, French) and set the Time and date. You can try your keyboard right there
 note=The keyboard layout really changes the keys you type, also on the sign-in screen. Change it later in Terminal with: kb us / kb uk / kb de / kb fr, and the language with: lang spanish (and more)
 note=New simple lock screen: just a small clock and date and one line of text on your wallpaper
 note=New ZimOS logo: a blue Z with a tail that wraps around it
 note=ZimCode apps can now remember things: the new save line keeps every var and list in the App Data folder, and it is loaded again when the app starts (load and forget lines too). The Click Counter demo uses it
+note=Skins: write skin lines in a Create app (skin theme dark, skin accent teal, skin dock left and more) and the whole system changes when the app opens. Publish it with category Skin so others can get it from the Store. Skin undo puts it back, in a button or the Terminal. Ocean Skin and Sunset Skin are in Software
+note=The lock screen and sign-in screen no longer slide or zoom
 note=Create editor: select text with Shift + arrows or by dragging the mouse, and use Ctrl+A, C, X, V, Z, Y, S, D (copy the line below) and L (select the line)
 note=New sign-in screen: a glass card with a big profile picture, a rounded password box with a go button, a new Choose user panel, and the sign-in words follow your language
 note=Still ZimOS 2.0.27
