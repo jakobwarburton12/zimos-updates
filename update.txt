@@ -1,15 +1,12 @@
 ZIMUPDATE 1
-build=135
+build=136
 version=2.0.27
-title=ZimOS 2.0.27 - Online Drive, organizations with roles, much bigger skins
-note=New app: Online Drive (Help menu, Terminal: org, or add it to your dock). Join or start an online business, school or domain, and see Shared with me, My work (online if you want) and Other work
-note=Organizations have roles: admin, teacher, student and member. Admins add people, change roles and remove people in the People tab
-note=Share a text file with everyone, only teachers, only students, only admins or one person. Open saves the file in your Downloads folder
-note=You choose who can use the organization on a computer: main users only, or everyone on the PC (Organization tab)
-note=A Work or School account now asks once for its online business or domain
-note=Skins can change a lot more: skin preset (ocean, sunset, midnight, mint, neon, classic, focus, easy), plus clock12, date, pointer, scroll, snap, doubleclick, docksize, startlabel, dockpins and quickaccess. Skin undo puts all of it back
-note=2 new skin examples in Software: Focus Skin and Easy Skin
-note=Run supabase-update-12.sql once in the Supabase SQL Editor to turn the Online Drive on
+title=ZimOS 2.0.27 - WORK ONLINE drive, Work setup asks for your domain, News z/ and scrolling communities
+note=New drive in File Explorer: WORK ONLINE (W:). Open it from This PC or the left panel. Folders: Shared with me, My work and Other work. Double-click a file and it is saved in Downloads and opens in Notepad
+note=Setup: choosing a Work account now asks for your online business or school domain (join it or start it, and who can use it on this computer). ZimOS joins it by itself as soon as the account is online
+note=News communities are now z/ (z/general, z/apps ...) instead of r/. Starting a community makes a z/ one
+note=News: the community buttons scroll now. Use the < and > arrows, or turn the mouse wheel over the row of buttons, so every community can be reached
+note=Run supabase-update-12.sql once (from the last update) if you have not yet, to turn the Online Drive on
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
