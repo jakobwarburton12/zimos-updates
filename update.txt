@@ -1,12 +1,13 @@
 ZIMUPDATE 1
-build=136
+build=137
 version=2.0.27
-title=ZimOS 2.0.27 - WORK ONLINE drive, Work setup asks for your domain, News z/ and scrolling communities
-note=New drive in File Explorer: WORK ONLINE (W:). Open it from This PC or the left panel. Folders: Shared with me, My work and Other work. Double-click a file and it is saved in Downloads and opens in Notepad
-note=Setup: choosing a Work account now asks for your online business or school domain (join it or start it, and who can use it on this computer). ZimOS joins it by itself as soon as the account is online
-note=News communities are now z/ (z/general, z/apps ...) instead of r/. Starting a community makes a z/ one
-note=News: the community buttons scroll now. Use the < and > arrows, or turn the mouse wheel over the row of buttons, so every community can be reached
-note=Run supabase-update-12.sql once (from the last update) if you have not yet, to turn the Online Drive on
+title=ZimOS 2.0.27 - Drag files into W:, Drop Zone, Other People, Work and Lockdown removed
+note=Drag a text file onto WORK ONLINE (W:) or one of its folders and it goes online. My Work keeps it for you, Drop Zone hands it in, Other Files shares it with everyone, and a person's folder sends it to that person
+note=W: now has five folders: My Work, Shared With Me, Other People, Drop Zone and Other Files
+note=Other People: pick a person and type THEIR ZimOS password to open their online files. Five wrong tries lock that person for 10 minutes
+note=Drop Zone: teachers and admins see everything dropped there. Everybody else only sees their own
+note=Work mode and Lockdown are gone from Settings and from first-time setup. A Work account now just asks for its online domain
+note=Run supabase-update-13.sql once in the Supabase SQL Editor (after update 12) to turn the new folders on
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
