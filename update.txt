@@ -1,13 +1,12 @@
 ZIMUPDATE 1
-build=137
+build=138
 version=2.0.27
-title=ZimOS 2.0.27 - Drag files into W:, Drop Zone, Other People, Work and Lockdown removed
-note=Drag a text file onto WORK ONLINE (W:) or one of its folders and it goes online. My Work keeps it for you, Drop Zone hands it in, Other Files shares it with everyone, and a person's folder sends it to that person
-note=W: now has five folders: My Work, Shared With Me, Other People, Drop Zone and Other Files
-note=Other People: pick a person and type THEIR ZimOS password to open their online files. Five wrong tries lock that person for 10 minutes
-note=Drop Zone: teachers and admins see everything dropped there. Everybody else only sees their own
-note=Work mode and Lockdown are gone from Settings and from first-time setup. A Work account now just asks for its online domain
-note=Run supabase-update-13.sql once in the Supabase SQL Editor (after update 12) to turn the new folders on
+title=ZimOS 2.0.27 - System Files, system script, Addons in Software
+note=New place in File Explorer: System Files (left panel). Its files are protected: opening one asks for the administrator password, and the password is remembered for a while so you are not asked again and again (10 minutes now by default on a new install)
+note=startup.zs in System Files is the system script. It runs every time somebody signs in. Lines: skin (any skin line or preset), alias name text (a new Terminal command), open app (opens an app), say text (shows a message)
+note=Addons: any app in Software with the category Addon changes ZimOS when it is installed. Installing one needs the administrator password. Quick Commands and Study Desk are two examples in Software
+note=Make your own: edit startup.zs in System Files, then in Create open the Skins tab and press Import system file and then Publish addon
+note=Terminal: alias lists the commands your addons added, and sysfiles opens System Files
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
