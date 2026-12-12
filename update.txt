@@ -1,11 +1,11 @@
 ZIMUPDATE 1
 build=143
 version=2.0.27
-title=ZimOS 2.0.27 - Messages fixed and redesigned
-note=Messages is now a proper app: it is in the Apps menu with its own icon, and you can still open it from the Start menu or by typing messages in the Terminal
-note=Fixed Find / Add friend saying Cannot reach the server over and over. The cause was on the server: run supabase-update-16.sql once in the Supabase SQL Editor (after update 15)
-note=Messages now tells you what really went wrong (no internet, SQL not run, server error), waits longer between retries, and says Friend request sent / You are friends now when you add someone
-note=New roomier look: bigger window, a proper tab bar, larger avatars and rows, rounder message bubbles, a bigger message box and a connection status at the bottom of the sidebar
+title=ZimOS 2.0.27 - Cloud Browser is in the Browser, Messages profiles
+note=The Cloud Browser is part of the normal Browser now: press the Cloud button next to the address bar to open pages in a real Chromium on GitHub, press it again to go back. The separate Cloud Browser app is gone (Terminal: cloud still opens the Browser in cloud mode)
+note=Waking up now stops after 40 seconds: the waking up message goes away and tells you what to check, instead of waiting forever. It also checks twice as fast, and typing and scrolling are sent in batches so it feels quicker
+note=Messages has profiles: click your picture and name at the top of Messages to choose a display name and a username, pick a colour and add a profile picture from your own PNG / JPG / BMP files. Friends see your name and picture, and Find also searches usernames and names
+note=Run supabase-update-17.sql once in the Supabase SQL Editor (after update 16) to turn profiles on
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
