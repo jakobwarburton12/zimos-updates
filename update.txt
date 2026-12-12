@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=151
+build=152
 version=2.0.27
-title=ZimOS 2.0.27 - New lock / sign-in screen
-note=The lock and sign-in screen is redesigned: a clean screen with your picture and name in the middle, a big clock at the top, and a pill shaped password box at the bottom with a round go button
-note=Under the password pill there is a Show all users button. It spreads every account out as a row of cards. Point at a card to lift it, press it to sign in as that user, and Back returns to the password screen
-note=The card behind the sign-in is gone, so the wallpaper shows through
+ver=ZimOSv.13.12.26.1
+title=ZimOS 2.0.27 (ZimOSv.13.12.26.1) - Date versions, redesigned top bar
+note=ZimOS keeps version 2.0.27 and now also has a date version: ZimOSv.13.12.26.1 means day 13, month 12, year 26, update number 1 of that day. You can see it in About, Settings > About and with the ver command
+note=Top bar redesign: the clock now sits in its own always-visible pill, the Start pill and the clock pill have a clean glass outline and a soft highlight, and the bar has a brighter glass edge
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
