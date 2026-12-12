@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=140
+build=141
 version=2.0.27
-title=ZimOS 2.0.27 - Calculator: BEDMAS / BODMAS, brackets and a guide
-note=The Calculator now follows the real order of operations (BEDMAS / BODMAS): brackets first, then powers, then divide and multiply, then add and subtract. So 2+3*4 is 14 and (2+3)*4 is 20
-note=New ( ) and ^ buttons, you can type whole sums with the keyboard, the answer shows live while you type, and 2(3+4) works too. Press the ? button on the Calculator for a full guide
-note=The Terminal calc command uses the same maths: calc 2+3*(4-1). Type calcguide to read the guide in the Terminal
+title=ZimOS 2.0.27 - Messages: chat with friends online
+note=New Messages app: chat with your friends online using your ZimOS account. Add friends, search for people, accept or decline requests, and message them. It looks like a modern chat app with colour avatars, online dots and message bubbles
+note=It keeps running in the background, so you get a notification the moment a friend messages you or sends a request, even when the Messages window is closed. Messages show up in about a second
+note=Run supabase-update-15.sql once in the Supabase SQL Editor (after update 10) to turn Messages on. Open it from the Start menu or type messages in the Terminal
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
