@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=144
+build=145
 version=2.0.27
-title=ZimOS 2.0.27 - Cloud Browser is in the Browser, Messages profiles
-note=The Cloud Browser is part of the normal Browser now: press the Cloud button next to the address bar to open pages in a real Chromium on GitHub, press it again to go back. The separate Cloud Browser app is gone (Terminal: cloud still opens the Browser in cloud mode)
-note=Waking up now stops after 40 seconds: the waking up message goes away and tells you what to check, instead of waiting forever. It also checks twice as fast, and typing and scrolling are sent in batches so it feels quicker
-note=Messages has profiles: click your picture and name at the top of Messages to choose a display name and a username, pick a colour and add a profile picture from your own PNG / JPG / BMP files. Friends see your name and picture, and Find also searches usernames and names
-note=Run supabase-update-17.sql once in the Supabase SQL Editor (after update 16) to turn profiles on
+title=ZimOS 2.0.27 - Round buttons everywhere, Cloud Browser never gives up
+note=Every window button is now a proper round button: minimize, full screen and close always sit in a circle (amber, green and red when you point at them), not only when hovered
+note=The icon and name in a window title bar sit in a round pill, tabs in File Explorer, Terminal and Notepad have a round icon badge, and their little close x is a circle too
+note=Buttons in Settings and the app pop-ups are fully round, so the whole UI looks the same
+note=The Cloud Browser no longer stops after 40 seconds: it keeps waking up until the browser answers, shows how long it has been waiting, and press Cloud again to stop
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
