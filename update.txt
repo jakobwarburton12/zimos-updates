@@ -1,11 +1,10 @@
 ZIMUPDATE 1
-build=147
+build=148
 version=2.0.27
-title=ZimOS 2.0.27 - Tabs and buttons with a bar around them
-note=Tabs and buttons are back to how they were, now with a clean bar (outline) around each one, including the minimize, full screen and close buttons
-note=The amber / green colour hover on the window buttons is gone: they use the normal soft hover, close is red as before
-note=The extra round icon badges and the title pill are removed
-note=Windows keep the glass rim, and the Z logo easter egg in About is still there
+title=ZimOS 2.0.27 - Button groups in a pill, nicer window buttons
+note=The minimize, full screen and close buttons now sit together inside one pill, each a round button that lights up when you point at it (close turns red)
+note=The buttons in a title bar (Save / Undo / Redo, New folder / New file, Help, Today, Clear) are grouped in a pill too
+note=The depth effects on windows (glass rim and title sheen) are removed
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
