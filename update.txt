@@ -1,13 +1,13 @@
 ZIMUPDATE 1
-build=153
+build=154
 version=2.0.27
-ver=ZimOSv.13.12.26.2
-title=ZimOS 2.0.27 (ZimOSv.13.12.26.2) - DockIt, WinIt, LockIt and CustomIt
-note=Four new apps to make ZimOS yours, find them in the Apps menu (or type dockit, winit, lockit or customit in the Terminal). Every change shows at once and is saved
-note=DockIt: icon size, space between icons, hover zoom, click bounce, open-app dots, dock glass and shadow, hover highlight, plus position, alignment, size and auto-hide
-note=WinIt: see-through windows (opacity, opacity when not in focus, while dragging), blur behind windows, dimming, shadow strength, focus glow, accent outline and edge snapping on or off
-note=LockIt: lock screen clock (size and place), date, month calendar, system and message widgets in small, medium or large and 9 places, wallpaper dim, blur, tint, plus the sign-in screen (clock, logo, dim, card style, widgets)
-note=CustomIt: top bar tint and on/off, new apps open normal / maximised / fullscreen, 6 Ctrl+Alt+number hotkeys, auto-lock, do not disturb, hot corners and 16 start-up apps. Still ZimOS 2.0.27
+ver=ZimOSv.13.12.26.3
+title=ZimOS 2.0.27 (ZimOSv.13.12.26.3) - Hibernate, cleaner corners, more WinIt and LockIt options
+note=Hibernate: CustomIt > Shut down > "When you shut down" = Hibernate keeps your open apps for next time and powers off with no questions. Also in the dock menu, the Terminal (hibernate) and as a Ctrl+Alt hotkey. Needs ZimOS installed on the disk
+note=Cleaner corners: the dock, lock screen cards, sign-in cards and every window no longer have darker corners
+note=App windows: the icon and the name now sit in a rounded pill like the window buttons. Notepad New tab is now a button in the Save / Redo / Undo group
+note=WinIt: minimise and maximise buttons on or off, buttons on the left or right, button order, space from the edge and the title pill on or off
+note=LockIt: 5 new widgets (Today card, analog clock, day progress, week strip, quote) in small, medium or large and 9 places. Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
