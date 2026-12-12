@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=145
+build=146
 version=2.0.27
-title=ZimOS 2.0.27 - Round buttons everywhere, Cloud Browser never gives up
-note=Every window button is now a proper round button: minimize, full screen and close always sit in a circle (amber, green and red when you point at them), not only when hovered
-note=The icon and name in a window title bar sit in a round pill, tabs in File Explorer, Terminal and Notepad have a round icon badge, and their little close x is a circle too
-note=Buttons in Settings and the app pop-ups are fully round, so the whole UI looks the same
-note=The Cloud Browser no longer stops after 40 seconds: it keeps waking up until the browser answers, shows how long it has been waiting, and press Cloud again to stop
+title=ZimOS 2.0.27 - Glassy, liquid UI with depth, Z logo easter egg
+note=Buttons, tabs, pills and title bars now have a glassy, liquid look: a soft highlight on top, a bright rim and a little shadow underneath so they look raised
+note=Windows get a shiny glass rim and a light sheen across the title bar
+note=Easter egg: click the Z logo in About (the About app or Settings > About) and it spins and pops with sparkles. Click it 5 times quickly for the party spin
+note=About now uses the Z logo as its icon (title bar, dock and menus)
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
