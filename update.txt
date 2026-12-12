@@ -1,10 +1,11 @@
 ZIMUPDATE 1
-build=141
+build=142
 version=2.0.27
-title=ZimOS 2.0.27 - Messages: chat with friends online
-note=New Messages app: chat with your friends online using your ZimOS account. Add friends, search for people, accept or decline requests, and message them. It looks like a modern chat app with colour avatars, online dots and message bubbles
-note=It keeps running in the background, so you get a notification the moment a friend messages you or sends a request, even when the Messages window is closed. Messages show up in about a second
-note=Run supabase-update-15.sql once in the Supabase SQL Editor (after update 10) to turn Messages on. Open it from the Start menu or type messages in the Terminal
+title=ZimOS 2.0.27 - Messages fixed and redesigned
+note=Messages is now a proper app: it is in the Apps menu with its own icon, and you can still open it from the Start menu or by typing messages in the Terminal
+note=Fixed Find / Add friend saying Cannot reach the server over and over. The cause was on the server: run supabase-update-16.sql once in the Supabase SQL Editor (after update 15)
+note=Messages now tells you what really went wrong (no internet, SQL not run, server error), waits longer between retries, and says Friend request sent / You are friends now when you add someone
+note=New roomier look: bigger window, a proper tab bar, larger avatars and rows, rounder message bubbles, a bigger message box and a connection status at the bottom of the sidebar
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
