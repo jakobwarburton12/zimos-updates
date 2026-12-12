@@ -1,5 +1,5 @@
 ZIMUPDATE 1
-build=143
+build=144
 version=2.0.27
 title=ZimOS 2.0.27 - Cloud Browser is in the Browser, Messages profiles
 note=The Cloud Browser is part of the normal Browser now: press the Cloud button next to the address bar to open pages in a real Chromium on GitHub, press it again to go back. The separate Cloud Browser app is gone (Terminal: cloud still opens the Browser in cloud mode)
