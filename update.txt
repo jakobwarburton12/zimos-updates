@@ -1,5 +1,5 @@
 ZIMUPDATE 1
-build=142
+build=143
 version=2.0.27
 title=ZimOS 2.0.27 - Messages fixed and redesigned
 note=Messages is now a proper app: it is in the Apps menu with its own icon, and you can still open it from the Start menu or by typing messages in the Terminal
