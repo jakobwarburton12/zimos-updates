@@ -1,11 +1,13 @@
 ZIMUPDATE 1
-build=152
+build=153
 version=2.0.27
-ver=ZimOSv.13.12.26.1
-title=ZimOS 2.0.27 (ZimOSv.13.12.26.1) - Date versions, redesigned top bar
-note=ZimOS keeps version 2.0.27 and now also has a date version: ZimOSv.13.12.26.1 means day 13, month 12, year 26, update number 1 of that day. You can see it in About, Settings > About and with the ver command
-note=Top bar redesign: the clock now sits in its own always-visible pill, the Start pill and the clock pill have a clean glass outline and a soft highlight, and the bar has a brighter glass edge
-note=Still ZimOS 2.0.27
+ver=ZimOSv.13.12.26.2
+title=ZimOS 2.0.27 (ZimOSv.13.12.26.2) - DockIt, WinIt, LockIt and CustomIt
+note=Four new apps to make ZimOS yours, find them in the Apps menu (or type dockit, winit, lockit or customit in the Terminal). Every change shows at once and is saved
+note=DockIt: icon size, space between icons, hover zoom, click bounce, open-app dots, dock glass and shadow, hover highlight, plus position, alignment, size and auto-hide
+note=WinIt: see-through windows (opacity, opacity when not in focus, while dragging), blur behind windows, dimming, shadow strength, focus glow, accent outline and edge snapping on or off
+note=LockIt: lock screen clock (size and place), date, month calendar, system and message widgets in small, medium or large and 9 places, wallpaper dim, blur, tint, plus the sign-in screen (clock, logo, dim, card style, widgets)
+note=CustomIt: top bar tint and on/off, new apps open normal / maximised / fullscreen, 6 Ctrl+Alt+number hotkeys, auto-lock, do not disturb, hot corners and 16 start-up apps. Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
