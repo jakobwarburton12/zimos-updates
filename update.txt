@@ -1,11 +1,12 @@
 ZIMUPDATE 1
-build=155
+build=156
 version=2.0.27
-ver=ZimOSv.13.12.26.4
-title=ZimOS 2.0.27 (ZimOSv.13.12.26.4) - Hibernate fixed, new button design
-note=Hibernate fixed: it now comes back signed in, with every app you had open still open (Terminal, Browser, Settings and all the other apps, not just Notepad and Files)
-note=New button design: every button is now a soft pill with a gentle shine and a little shadow
-note=The Help button in the Terminal title bar now sits evenly inside its round bar
+ver=ZimOSv.13.12.26.5
+title=ZimOS 2.0.27 (ZimOSv.13.12.26.5) - Dev password, swap back in Recovery, flat buttons
+note=Dev updates now need the developer password (the same one as the Publisher)
+note=Recovery > Advanced options: "Switch back to the old update" button on dev updates
+note=Dev versions show a watermark: do not share the password or take photos
+note=Buttons are flat again: no shine and no shadow
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
