@@ -1,12 +1,10 @@
 ZIMUPDATE 1
-build=139
+build=140
 version=2.0.27
-title=ZimOS 2.0.27 - Cloud Browser: a real browser that runs on GitHub, not on your PC
-note=New app: Cloud Browser (Help menu, the dock + menu, or Terminal: cloud). It opens any page in a real Chromium browser on GitHub's computers and shows you a picture of the page, so modern websites work
-note=Type an address or some words to search for. Click on the picture to click on the page. In the Do box type: click Sign in, type hello, search cats, press Enter, scroll down, back, reload
-note=How it works: ZimOS asks Supabase, Supabase sends an alert to GitHub which wakes the browser (about 40 seconds the first time, then a few seconds per step). It goes back to sleep after 5 quiet minutes
-note=Set it up once: run supabase-update-14.sql in Supabase, then follow README.txt in the zimos-browser-worker folder (a free GitHub repository with two secrets and a token)
-note=The old built-in Browser is still there for simple pages
+title=ZimOS 2.0.27 - Calculator: BEDMAS / BODMAS, brackets and a guide
+note=The Calculator now follows the real order of operations (BEDMAS / BODMAS): brackets first, then powers, then divide and multiply, then add and subtract. So 2+3*4 is 14 and (2+3)*4 is 20
+note=New ( ) and ^ buttons, you can type whole sums with the keyboard, the answer shows live while you type, and 2(3+4) works too. Press the ? button on the Calculator for a full guide
+note=The Terminal calc command uses the same maths: calc 2+3*(4-1). Type calcguide to read the guide in the Terminal
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
