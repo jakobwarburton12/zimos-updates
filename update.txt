@@ -1,11 +1,9 @@
 ZIMUPDATE 1
-build=149
+build=150
 version=2.0.27
-title=ZimOS 2.0.27 - Every Z logo spins, smoother profile pictures
-note=Press any Z logo (About, Settings > About, the Start menu, login, lock and setup screens, the installer) and it spins. Press it 5 times fast for the party spin
-note=Profile pictures in Messages are smooth now: round edges are anti-aliased and the picture is scaled smoothly instead of blocky
-note=Fixed the Messages profile picture glitch: after you change your picture the old one stays on screen until the new one has loaded, so it no longer flashes back to the letter
-note=The pill round the minimize / full screen / close buttons now blends into the title bar, with a softer outline on every button and tab
+title=ZimOS 2.0.27 - One tab pill, round only at the top
+note=Only the buttons at the top are round now: the minimize / full screen / close pill, the button group (Save, Undo, New folder...) and the tab bar. Every other button is back to the normal soft rectangle shape without an outline
+note=All the tabs now sit together inside one pill (File Explorer, Browser, Terminal, Notepad) instead of each tab having its own outline. The selected tab is highlighted, the rest blend into the bar, and the new tab + button is inside the same pill
 note=Still ZimOS 2.0.27
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
