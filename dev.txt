@@ -1,16 +1,14 @@
 ZIMUPDATE 1
-build=157
-version=3.0 Beta
-ver=ZimOSv.13.12.26.6
-title=ZimOS 3 Beta (ZimOSv.13.12.26.6) - New Apps menu, Desktop overview, QuickIt, Sleep, new window buttons
-note=This is a beta of ZimOS 3: the version name now says ZimOS 3.0 Beta
-note=New Apps menu: folder cards with app previews, every app sorted into folders, new tile look
-note=Pages slide and apps pop in one after another when you swap between Pinned, All apps and folders
-note=New minimize / maximize / restore / close icons and a springy hover on the window buttons
-note=New app QuickIt: pick what every quick settings tile does, plus tile look, colour, panel place, width and animation
-note=Sleep: in the power menu, as a quick settings tile, the sleep command in Terminal, and Sleep after (CustomIt)
-note=New Desktop overview look with pills, a staggered card animation, tint, dim and corner settings
-note=CustomIt has new Apps menu and Desktop overview settings
+build=158
+version=3
+ver=ZimOSv.13.12.26.7
+title=ZimOS 3 (ZimOSv.13.12.26.7) - New animations, dropdown choices, more skin options, customize command
+note=ZimOS 3: the Beta tag is gone - About, Settings, Recovery, start-up and the boot menu all say ZimOS 3
+note=All animations redesigned: the new Float window animation, new easing curves, and Animation feel / Animation speed / Window animation in CustomIt
+note=Every choice in DockIt, WinIt, LockIt, CustomIt and QuickIt is now a dropdown that lists all the options, and it unrolls with its own animation
+note=Switches slide and fade their colour instead of jumping
+note=Skin builder: the new More settings button adds any DockIt, WinIt, LockIt, CustomIt or QuickIt setting to a skin (for example skin customit.animation_feel springy)
+note=Code apps and Terminal: new customize command (customize <app>.<setting> <value>, customize list <app>)
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos-dev/ZimOS-2.iso
 url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos-dev/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos-dev/ZimOS-2.kernel
