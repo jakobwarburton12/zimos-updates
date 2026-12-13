@@ -1,14 +1,12 @@
 ZIMUPDATE 1
-build=162
+build=164
 version=3
-ver=ZimOSv.14.12.26.1
-title=ZimOS 3 (ZimOSv.14.12.26.1) - New Software app, clickable notifications, more window managers, build your own lock and sign-in screen
-note=Software is redesigned: a colourful header with the search and categories inside it, glossy app icons, tinted cards that glow when you point at them, an Installed badge, bigger featured cards and tidier section titles
-note=Notifications are clickable: tap one (the pop-up, the list in the top bar, or the calendar panel) and ZimOS opens what it is about: Update ZimOS, Files, Calendar, Defender, Messages, Software, Screen time and more
-note=LockIt: choose what the sign-in screen shows. Switch the profile picture, user name, glow rings, Show all users, Restart and Shut down, accessibility button and the date on or off
-note=LockIt: three new lock screen things (Greeting, Notifications, Current user), a Clean lock screen switch (only the clock) and each one can go in any of 9 places
-note=6 more window managers in WinIt: Aqua, Blueprint, Candy, Forest, Midnight and Amber terminal (Terminal: wm list)
-note=Apps have their own menus now: every window has a Menu button in its title bar (File, Edit and the rest open from there) and the top bar no longer shows them
-note=Top bar off: Notifications and Quick settings open together as one panel right above the clock on the dock
+ver=ZimOSv.14.12.26.3
+title=ZimOS 3 Beta (ZimOSv.14.12.26.3) - top bar menus are back, a redesigned top bar, a new File Explorer with Tools
+note=Top bar menus are back: File, Edit and the rest of every app show in the top bar again. The Menu button in the window title bar only appears when you switch the top bar off
+note=Top bar redesign: glass strip with a glowing accent line, the app name in an accent pill, a clock pill with a dim date and a bold time, and a softer tray
+note=File Explorer redesign: breadcrumb address bar, a status bar (items, selection, size, free space), softer striped rows with an accent marker and bold folders
+note=File Explorer Tools button: Copy, Cut, Paste, Duplicate, Select all or none, Properties, Compress to ZIP, Copy path, Refresh and Sort (name, size, type, newest)
+note=The Explorer menus (File, Edit, Go and the new Sort) have the new tools too, in the top bar or in the window Menu button
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos-dev/ZimOS-2.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos-dev/ZimOS-2.kernel
