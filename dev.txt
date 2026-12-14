@@ -1,10 +1,9 @@
 ZIMUPDATE 1
-build=172
+build=173
 version=3
-ver=ZimOSv.15.12.26.3
-title=ZimOS 3 Beta (ZimOSv.15.12.26.3) - Beta UI: System Manager + ZimOS Control title bar buttons, round back button in ZimOS Control, Guide and Software / Store
-note=NEW System Manager: Shut down, Restart and Installer buttons now sit in the title bar (they are still in the page too)
-note=NEW ZimOS Control: Terminal and Settings buttons in the title bar, and a round back button on the left that goes back to the page you were on
-note=NEW Round back button (needs Beta UI > Window style > Round back button): also in the Guide (previous step) and in Software / Store (back from an app's page), next to Settings, File Explorer and Browser
+ver=ZimOSv.15.12.26.4
+title=ZimOS 3 Beta (ZimOSv.15.12.26.4) - Beta UI: Settings names centred (Settings in the middle of the sidebar, Settings - page in the middle of the main panel)
+note=Settings: the name at the top of the sidebar is now centred in the sidebar, and Settings - page (like Settings - Wallpaper) is centred in the main panel. The back button and search box stay on the left
+note=System Manager and ZimOS Control title bar buttons, plus the round back button in ZimOS Control, Guide and Software / Store (from the last update)
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos-dev/ZimOS-2.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos-dev/ZimOS-2.kernel
