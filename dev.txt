@@ -1,13 +1,9 @@
 ZIMUPDATE 1
-build=175
+build=176
 version=3
-ver=ZimOSv.15.12.26.6
-title=ZimOS 3 Beta (ZimOSv.15.12.26.6) - Beta: smarter Quick Search / Ask Search (where is it, dates, birthdays, pictures) and rounded window corners
-note=NEW Quick Search and Ask Search know where things are: "where can I swap my wallpaper" shows Settings > Wallpaper, and Enter takes you there. Works for the other Settings pages and for apps too ("where can I draw")
-note=NEW Dates: "how long till march 9" counts the days (the next one), "how long till march 9 2028" uses the year you write, "how long till my birthday" finds your event. Weekdays, tomorrow and Christmas work too. Enter shows it in the Calendar
-note=NEW Add events by typing: "add march 9 to the calendar for my birthday every year", "add dentist on wednesday at 3pm". Say "my name is ..." in Ask Search and a birthday is named after you; or just write the name yourself
-note=NEW Pictures: screenshots are saved with the app and the date (Shot-Paint-2026-12-15-1.png). "where is the photo of that app I took yesterday" finds it, and Enter opens it
-note=FIX The sidebar going up over the title bar no longer makes the top-left corner of the window pointy: all four window corners stay round
-note=Older news stories (Update 6.4 and below) were removed from News to keep the kernel small enough
+ver=ZimOSv.15.12.26.7
+title=ZimOS 3 Beta (ZimOSv.15.12.26.7) - Beta: fixes the black screen after updating
+note=FIX Updating from inside ZimOS could end in a black screen at the next start: the new kernel file was almost exactly as big as the download buffer, so the end of it was cut off. The kernel is smaller now, the buffer is bigger, and an update that was cut short is refused instead of installed
+note=Older news stories (the ZimOS 2 era) were removed from News to keep the kernel small enough for updating
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos-dev/ZimOS-2.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos-dev/ZimOS-2.kernel
