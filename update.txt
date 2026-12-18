@@ -1,12 +1,10 @@
 ZIMUPDATE 1
-build=193
+build=194
 version=3
-ver=ZimOSv.19.12.26.2
-title=ZimOS 3 (ZimOSv.19.12.26.2) - Recovery partition, Rollback, Boot options, Safe mode
-note=NEW Recovery partition: a separate 8 MB partition at the end of the disk that survives a full wipe
-note=NEW Rollback app: the last 5 updates, Go to this or Go + wipe newer (also in Recovery and the Terminal: rollback)
-note=NEW Boot options: press F8 while ZimOS starts - 1 Normal, 2 Safe mode, 3 Command line
-note=NEW Black error screens with an error code + ZimOS-error-codes.txt (Terminal: errorcodes)
+ver=ZimOSv.19.12.26.3
+title=ZimOS 3 (ZimOSv.19.12.26.3) - Safe mode blocks the internet
+note=NEW Safe mode switches the internet off (no downloads, sync, updates or browsing) as well as the start-up apps
+note=Safe mode badge now says what is off
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
