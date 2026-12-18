@@ -1,7 +1,7 @@
 ZIMUPDATE 1
-build=191
+build=192
 version=3
-ver=ZimOSv.18.12.26.2
+ver=ZimOSv.19.12.26.1
 title=ZimOS 3 (ZimOSv.18.12.26.2) - the Start menu badge says ZimOS 3
 note=FIX The badge in the Start menu header now says ZimOS 3
 note=FIX The update window and release notes use the plain ZimOS 3 name
