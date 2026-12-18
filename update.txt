@@ -1,15 +1,11 @@
 ZIMUPDATE 1
-build=156
-version=2.0.27
-ver=ZimOSv.13.12.26.5
-title=ZimOS 2.0.27 (ZimOSv.13.12.26.5) - Dev password, swap back in Recovery, flat buttons
-note=Dev updates now need the developer password (the same one as the Publisher)
-note=Recovery > Advanced options: "Switch back to the old update" button on dev updates
-note=Dev versions show a watermark: do not share the password or take photos
-note=Buttons are flat again: no shine and no shadow
+build=191
+version=3
+ver=ZimOSv.18.12.26.2
+title=ZimOS 3 (ZimOSv.18.12.26.2) - the Start menu badge says ZimOS 3
+note=FIX The badge in the Start menu header now says ZimOS 3
+note=FIX The update window and release notes use the plain ZimOS 3 name
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
-url32=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2-32bit.iso
 kernel64=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2.kernel
-kernel32=https://raw.githubusercontent.com/jakobwarburton12/zimos-updates/isos/ZimOS-2-32bit.kernel
