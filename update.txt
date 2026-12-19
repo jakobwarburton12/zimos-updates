@@ -5,6 +5,7 @@ ver=ZimOSv.19.12.26.8
 title=ZimOS 3 (ZimOSv.19.12.26.8) - nicer GRUB and Recovery
 note=NEW GRUB menu is now graphical (picture, bigger text, colours)
 note=NEW With the GRUB menu OFF nothing can open it at start-up (no Shift or Esc); turn it back on with  zi grub on
+note=FIXED Windows on a second disk now starts from the GRUB menu (the disks are swapped first, so Windows finds its boot data instead of opening Recovery)
 note=NEW Recovery looks better: gradient background, coloured tiles and a highlighted selection
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
