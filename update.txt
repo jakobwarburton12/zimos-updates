@@ -1,10 +1,12 @@
 ZIMUPDATE 1
-build=205
+build=206
 version=3
-ver=ZimOSv.20.12.26.6
-title=ZimOS 3 (ZimOSv.20.12.26.6) - Installer entry only when the ISO is attached
-note=CHANGED the GRUB entry is now called ZimOS 3 Installer, it starts ZimOS 3 from the disk normally and opens the Installer
-note=NEW ZimOS remembers whether a ZimOS ISO is attached to the PC, so the GRUB entry only shows when it is
+ver=ZimOSv.20.12.26.7
+title=ZimOS 3 (ZimOSv.20.12.26.7) - Windows in the GRUB menu + zi grub-hide
+note=FIXED the GRUB menu lists Windows and Linux right under ZimOS 3 and the menu is taller, so no entry is cut off at the bottom
+note=FIXED GRUB looks for Windows a second way (its own search over every disk) when the first scan finds nothing
+note=NEW  zi grub-hide recovery | safemode | both | off  hides ZimOS 3 Recovery and / or ZimOS 3 Safe mode in the GRUB menu (they still start with F8 and from the Recovery tools)
+note=NEW after a force restart or a forced shutdown the hidden entries come back by themselves
 note=This needs the new ZimOS kernel too: update in Software > Updates (or install from the new ISO), then attach the new ISO, type  grub update  and restart
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
