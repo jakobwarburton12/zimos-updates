@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=201
+build=202
 version=3
-ver=ZimOSv.20.12.26.2
-title=ZimOS 3 (ZimOSv.20.12.26.2) - GRUB finds Windows and the disc
-note=FIXED GRUB names every disk and partition itself (no wildcards), so Windows on another disk is found and listed
-note=GRUB only lists Windows when it is really found, and ZimOS installer (disc) only when a ZimOS disc is really there
-note=Recovery: grouped Advanced options, descriptions and the outlined Back button (from the last update)
+ver=ZimOSv.20.12.26.3
+title=ZimOS 3 (ZimOSv.20.12.26.3) - Recovery and Safe mode in the GRUB menu
+note=NEW GRUB menu has ZimOS 3 Safe mode and ZimOS 3 Recovery entries
+note=FIXED GRUB looks at every disk and partition again (Windows and the ZimOS disc are listed only when really found)
+note=Recovery: grouped Advanced options, descriptions and the outlined Back button
 note=To get this on an installed PC: attach the new ISO and type  grub update  in the Terminal, then restart
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
