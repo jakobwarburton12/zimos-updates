@@ -1,11 +1,10 @@
 ZIMUPDATE 1
-build=196
+build=197
 version=3
-ver=ZimOSv.19.12.26.5
-title=ZimOS 3 (ZimOSv.19.12.26.5) - GRUB menu switch + Windows / Linux
-note=NEW The GRUB boot menu works from the hard disk too (no ISO needed): turn it on or off from the Terminal with  zi grub on / off  (Recovery: grub on / off)
-note=NEW GRUB lists Windows and Linux when it finds them on this PC (switch with  grub others on / off, countdown with  grub wait 5)
-note=New installs get the new boot loader; an older install gets it by reinstalling from the new ISO (Keep my files)
+ver=ZimOSv.19.12.26.6
+title=ZimOS 3 (ZimOSv.19.12.26.6) - GRUB menu on by default + grub update
+note=The GRUB boot menu is now ON by default on the hard disk (turn it off with  zi grub off)
+note=NEW  zi grub update  puts the new boot loader (BIOS + UEFI) on an existing install from the ZimOS disc - no reinstall needed
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
