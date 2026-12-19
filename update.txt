@@ -1,10 +1,10 @@
 ZIMUPDATE 1
-build=197
+build=198
 version=3
-ver=ZimOSv.19.12.26.6
-title=ZimOS 3 (ZimOSv.19.12.26.6) - GRUB menu on by default + grub update
-note=The GRUB boot menu is now ON by default on the hard disk (turn it off with  zi grub off)
-note=NEW  zi grub update  puts the new boot loader (BIOS + UEFI) on an existing install from the ZimOS disc - no reinstall needed
+ver=ZimOSv.19.12.26.7
+title=ZimOS 3 (ZimOSv.19.12.26.7) - GRUB menu on at every start
+note=The GRUB boot menu is now ON at every start by default, also on installs that still have the older boot loader (turn it off with  zi grub off)
+note=zi grub on / off sets both the new on-disk switch and the start-up flag; grub shows which boot loader this disk has
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
