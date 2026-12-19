@@ -1,10 +1,11 @@
 ZIMUPDATE 1
-build=195
+build=196
 version=3
-ver=ZimOSv.19.12.26.4
-title=ZimOS 3 (ZimOSv.19.12.26.4) - Recovery apps
-note=NEW Recovery is now a set of big square app tiles in the top left corner instead of squashed menus
-note=Start ZimOS, Advanced options, System reset and Recovery partition pages all use the tiles (arrow keys move across the grid)
+ver=ZimOSv.19.12.26.5
+title=ZimOS 3 (ZimOSv.19.12.26.5) - GRUB menu switch + Windows / Linux
+note=NEW The GRUB boot menu works from the hard disk too (no ISO needed): turn it on or off from the Terminal with  zi grub on / off  (Recovery: grub on / off)
+note=NEW GRUB lists Windows and Linux when it finds them on this PC (switch with  grub others on / off, countdown with  grub wait 5)
+note=New installs get the new boot loader; an older install gets it by reinstalling from the new ISO (Keep my files)
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
