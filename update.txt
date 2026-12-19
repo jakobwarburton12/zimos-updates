@@ -1,11 +1,11 @@
 ZIMUPDATE 1
-build=203
+build=204
 version=3
-ver=ZimOSv.20.12.26.4
-title=ZimOS 3 (ZimOSv.20.12.26.4) - GRUB: Recovery goes straight in, menu after a force restart
-note=NEW restarting into Recovery (or Safe mode) skips the GRUB menu and goes straight in
-note=NEW after a force restart or a forced shutdown the GRUB menu always shows, even when it is turned off
-note=NEW GRUB disk report entry in the boot menu: shows every disk GRUB can see and any Windows or ZimOS disc it finds
+ver=ZimOSv.20.12.26.5
+title=ZimOS 3 (ZimOSv.20.12.26.5) - Installer from the GRUB menu
+note=NEW GRUB menu entry ZimOS 3 installer (ISO attached to this PC): starts ZimOS and opens the Installer, which reads the attached ISO itself (GRUB on BIOS cannot see a CD that is not the boot disc)
+note=GRUB disk report entry removed again
+note=Recovery or Safe mode skip the GRUB menu; after a force restart the menu always shows
 note=To get this on an installed PC: attach the new ISO and type  grub update  in the Terminal, then restart
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
