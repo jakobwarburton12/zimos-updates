@@ -1,14 +1,13 @@
 ZIMUPDATE 1
-build=200
+build=201
 version=3
-ver=ZimOSv.20.12.26.1
-title=ZimOS 3 (ZimOSv.20.12.26.1) - easier Recovery and boot menu fixes
-note=NEW Recovery: Advanced options are sorted into Fix problems / Tools / Reset and power, with a line under the tiles saying what the chosen tile does
-note=NEW Recovery: the Back button is now a plain outlined pill in the top right, so it no longer looks like the other tiles
-note=FIXED GRUB now looks inside every partition, so Windows (and Linux) on another disk shows up in the boot menu
-note=FIXED the GRUB entry ZimOS installer (disc) only shows when a ZimOS disc is really there (no more missing install.img error)
-note=NEW clearer message in the Installer when no ZimOS disc is attached
-note=To get the GRUB fix on an installed PC: attach the new ISO and type  grub update  in the Terminal, then restart
+ver=ZimOSv.20.12.26.2
+title=ZimOS 3 (ZimOSv.20.12.26.2) - GRUB finds Windows and the disc
+note=FIXED GRUB names every disk and partition itself (no wildcards), so Windows on another disk is found and listed
+note=NEW if no Windows is found, GRUB still offers Windows (second hard disk - try) so you can always start it
+note=FIXED ZimOS installer (disc) is always in the GRUB menu and tells you plainly when it cannot see the disc
+note=Recovery: grouped Advanced options, descriptions and the outlined Back button (from the last update)
+note=To get this on an installed PC: attach the new ISO and type  grub update  in the Terminal, then restart
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
