@@ -1,12 +1,12 @@
 ZIMUPDATE 1
-build=208
+build=209
 version=3
-ver=ZimOSv.25.12.26.2
-title=ZimOS 3 (ZimOSv.25.12.26.2) - What Happened app, error reports, low-memory switch
-note=NEW app What Happened: every crash, freeze and memory warning, what it means, with Save and Duplicate
-note=NEW Recovery has an Error reports button with the same screen (or press E)
-note=NEW  zi grub-lowmem on | off   off = a PC without enough memory shows a kernel panic screen instead of starting the small kernel
-note=NEW  zi panic-test memory | disk | files | heat | power   shows a FAKE kernel panic and logs it. Nothing is damaged and the PC does not restart
+ver=ZimOSv.25.12.26.3
+title=ZimOS 3 (ZimOSv.25.12.26.3) - real kernel panics with error codes
+note=NEW real kernel panics with an error code that restart the PC: 4002 disk cannot be read, 4003 a system file is damaged (restarts into Recovery), 4004 processor too hot (real Intel PCs only)
+note=NEW 4001 not enough memory: the boot panic now restarts by itself. 4005 (power lost) is written to What Happened at the next start
+note=NEW the same error never restarts the PC more than twice in a row
+note=CHANGED test panics ( zi panic-test ... or the buttons in What Happened) now really restart the PC. Nothing is damaged
 note=Install from the new ISO, or attach it, type  grub update  and restart
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
