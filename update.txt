@@ -1,11 +1,13 @@
 ZIMUPDATE 1
-build=207
+build=208
 version=3
-ver=ZimOSv.25.12.26.1
-title=ZimOS 3 (ZimOSv.25.12.26.1) - low-memory Recovery kernel
-note=NEW a second, small kernel that loads on PCs with about 128 MB of memory (the normal kernel needs about 280 MB). It has the desktop and the built-in browser, with fewer windows, smaller pictures and no session restore
-note=NEW when the normal kernel cannot load because there is not enough memory, GRUB starts the low-memory kernel by itself. It also has its own entry: ZimOS 3 Recovery (low memory)
-note=It is kept on the boot partition, so install from the new ISO or attach it, type  grub update  and restart (the normal kernel update in Software > Updates does not change it)
+ver=ZimOSv.25.12.26.2
+title=ZimOS 3 (ZimOSv.25.12.26.2) - What Happened app, error reports, low-memory switch
+note=NEW app What Happened: every crash, freeze and memory warning, what it means, with Save and Duplicate
+note=NEW Recovery has an Error reports button with the same screen (or press E)
+note=NEW  zi grub-lowmem on | off   off = a PC without enough memory shows a kernel panic screen instead of starting the small kernel
+note=NEW  zi panic-test memory | disk | files | heat | power   shows a FAKE kernel panic and logs it. Nothing is damaged and the PC does not restart
+note=Install from the new ISO, or attach it, type  grub update  and restart
 storeurl=https://jrqijywlvqnefrawzhyl.supabase.co
 storekey=sb_publishable_hvVZEM_Qvofw8PPBMLgerw_BOWd4MFU
 url64=https://github.com/jakobwarburton12/zimos-updates/raw/isos/ZimOS-2.iso
